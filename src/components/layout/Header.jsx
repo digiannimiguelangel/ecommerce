@@ -30,11 +30,6 @@ function Header({ image }) {
                         </Link>
                     </li>
                     <li>
-                        <Link to="/gestion-cupones" className={styles.navLabel}>
-                            Cupones
-                        </Link>
-                    </li>
-                    <li>
                         <Link to="/nosotros" className={styles.navLabel}>
                             Nosotros
                         </Link>
@@ -42,9 +37,18 @@ function Header({ image }) {
                     {user ? (
                         <>
                             {user.rol === 'admin' && (
-                                <Link to="/gestion-productos" className={styles.navLabel}>
-                                    Gestión
-                                </Link>
+                                <>
+                                    <li>
+                                        <Link to="/gestion-productos" className={styles.navLabel}>
+                                            Gestión
+                                        </Link>
+                                    </li>
+                                    <li>
+                                        <Link to="/gestion-cupones" className={styles.navLabel}>
+                                            Cupones
+                                        </Link>
+                                    </li>
+                                </>
                             )}
                             <span>¡Hola, {user.email}!</span>
                             <button className={styles.logoutButton} onClick={logout}>

@@ -34,7 +34,12 @@ function App() {
               <Gestion />
             </ProtectedRoute>
           } />
-        <Route path="/gestion-cupones" element={<Cuponera />} />
+        <Route path="/gestion-cupones"
+          element={
+            <ProtectedRoute rolesPermitidos={['admin']}>
+              <Cuponera />
+            </ProtectedRoute>
+          } />
         <Route path="/login" element={<Login />} />
         <Route path="/registro" element={<Registro />} />
       </Route>
