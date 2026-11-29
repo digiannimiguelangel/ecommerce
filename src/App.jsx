@@ -12,6 +12,7 @@ import Inicio from './components/inicio/Inicio';
 import Gestion from './components/gestion/Gestion';
 import Cuponera from './components/cuponera/Cuponera';
 import Login from './components/login/Login';
+import ProtectedRoute from './components/protectedRoute/protectedRoute';
 
 const guaushop = '/images/logos/logo_guaushop.png';
 
@@ -27,7 +28,12 @@ function App() {
         <Route path="/producto/:id" element={<DetalleProducto />} />
         <Route path="/carrito" element={<Cart />} />
         <Route path="*" element={<h1 className={styles.notFound}>Página no encontrada</h1>} />
-        <Route path="/gestion-productos" element={<Gestion />} />
+        <Route path="/gestion-productos"
+          element={
+            <ProtectedRoute rolesPermitidos={['admin']}>
+              <Gestion />
+            </ProtectedRoute>
+          } />
         <Route path="/gestion-cupones" element={<Cuponera />} />
         <Route path="/login" element={<Login />} />
         <Route path="/registro" element={<Registro />} />
