@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { getAuth, signInWithEmailAndPassword } from 'firebase/auth';
 import { useNavigate } from 'react-router-dom';
 import styles from './Login.module.css';
@@ -50,6 +51,7 @@ const Login = () => {
                     Ingresar
                 </button>
             </form>
+            <p>¿No tenés una cuenta? <Link to="/registro">Registrate aquí</Link></p>
         </div>
     );
 };

@@ -1,4 +1,5 @@
 import './App.css';
+import Registro from './components/registro/Registro';
 import Cart from './components/cart/Cart';
 import ProductoListContainer from './components/producto/ProductoListContainer';
 import { Layout } from './components/layout/Layout';
@@ -29,6 +30,7 @@ function App() {
         <Route path="/gestion-productos" element={<Gestion />} />
         <Route path="/gestion-cupones" element={<Cuponera />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/registro" element={<Registro />} />
       </Route>
     </Routes>
   );
