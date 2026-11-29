@@ -53,6 +53,28 @@
     transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
+.logoutButton {
+    min-height: 32px;
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #9c27b0 0%, #7b1fa2 100%);
+    color: #fff;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.logoutButton:hover {
+    background: linear-gradient(135deg, #9c27b0 0%, #6a1b9a 100%);
+}
+
+.logoutButton:focus-visible {
+    outline: 3px solid #5b1676;
+    outline-offset: 3px;
+}
+
 .cartLink {
     position: relative;
     display: inline-flex;

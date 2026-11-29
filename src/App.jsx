@@ -10,6 +10,7 @@ import styles from './App.module.css';
 import Inicio from './components/inicio/Inicio';
 import Gestion from './components/gestion/Gestion';
 import Cuponera from './components/cuponera/Cuponera';
+import Login from './components/login/Login';
 
 const guaushop = '/images/logos/logo_guaushop.png';
 
@@ -27,6 +28,7 @@ function App() {
         <Route path="*" element={<h1 className={styles.notFound}>Página no encontrada</h1>} />
         <Route path="/gestion-productos" element={<Gestion />} />
         <Route path="/gestion-cupones" element={<Cuponera />} />
+        <Route path="/login" element={<Login />} />
       </Route>
     </Routes>
   );

@@ -1,11 +1,13 @@
 import styles from './Header.module.css';
 import { Link } from 'react-router-dom';
 import { useCart } from '../../context/CartContext.jsx';
+import { useAuth } from '../../context/AuthContext.jsx';
 
 function Header({ image }) {
 
     const { getCartQuantity } = useCart();
     const totalItems = getCartQuantity();
+    const { user, logout } = useAuth();
 
     return (
         <header className={styles.header}>
@@ -28,11 +30,6 @@ function Header({ image }) {
                         </Link>
                     </li>
                     <li>
-                        <Link to="/gestion-productos" className={styles.navLabel}>
-                            Gestión
-                        </Link>
-                    </li>
-                    <li>
                         <Link to="/gestion-cupones" className={styles.navLabel}>
                             Cupones
                         </Link>
@@ -42,6 +39,25 @@ function Header({ image }) {
                             Nosotros
                         </Link>
                     </li>
+                    {user ? (
+                        <>
+                            {user.rol === 'admin' && (
+                                <Link to="/gestion-productos" className={styles.navLabel}>
+                                    Gestión
+                                </Link>
+                            )}
+                            <span>¡Hola, {user.email}!</span>
+                            <button className={styles.logoutButton} onClick={logout}>
+                                Cerrar Sesión
+                            </button>
+                        </>
+                    ) : (
+                        <li>
+                            <Link to="/login">
+                                Login
+                            </Link>
+                        </li>
+                    )}
                     <li>
                         <Link to="/carrito" className={styles.cartLink} aria-label="Carrito">
                             <img className={styles.cartIcon} src="/images/carrito/carrito-de-compras.png" alt="Carrito" />
