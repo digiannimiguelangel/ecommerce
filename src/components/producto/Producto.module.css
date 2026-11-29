@@ -215,20 +215,32 @@
     }
 }
 
+.productHeading {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
 .viewDetailsLink {
-    display: block;
-    width: fit-content;
-    margin: 8px 0 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
     color: #176b9b;
-    font-size: 0.9rem;
-    font-weight: 700;
-    text-align: left;
+    border-radius: 6px;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .viewDetailsLink:hover {
     color: #125579;
+}
+
+.viewDetailsLink:focus-visible {
+    outline: 2px solid #176b9b;
+    outline-offset: 2px;
 }
 
 .productImage {
@@ -243,6 +255,8 @@
 }
 
 .productName {
+    min-width: 0;
+    overflow-wrap: anywhere;
     text-decoration: none;
     color: inherit;
     font-weight: 700;

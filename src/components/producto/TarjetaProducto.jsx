@@ -33,12 +33,23 @@ function TarjetaProducto(props) {
                     </button>
                 </div>
             )}
-            <h2 className={styles.productName}>{props.nombre}</h2>
+            <div className={styles.productHeading}>
+                <h2 className={styles.productName}>{props.nombre}</h2>
+                <Link
+                    to={`/producto/${props.id}`}
+                    className={styles.viewDetailsLink}
+                    aria-label={`Ver detalle de ${props.nombre}`}
+                    title="Ver detalle del producto"
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 11v5" />
+                        <path d="M12 8h.01" />
+                    </svg>
+                </Link>
+            </div>
             <p className={styles.details}>Precio: ${Number(props.precio).toFixed(2)}</p>
             <p className={styles.details}>Stock: {props.stock}</p>
-            <Link to={`/producto/${props.id}`} className={styles.viewDetailsLink}>
-                Detalle del Producto
-            </Link>
 
             <div className={styles.counter}>
                 <button onClick={decrementar} disabled={contador === 0}>-</button>

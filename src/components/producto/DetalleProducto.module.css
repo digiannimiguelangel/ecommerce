@@ -67,19 +67,25 @@
 }
 
 .volver {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
     margin-top: 24px;
-    padding: 10px 16px;
     border-radius: 6px;
-    background: #176b9b;
-    color: #fff;
-    font-weight: 700;
+    color: #176b9b;
     text-decoration: none;
-    transition: background-color 0.2s ease;
+    transition: color 0.2s ease;
 }
 
 .volver:hover {
-    background: #176b9b;
+    color: #125579;
+}
+
+.volver:focus-visible {
+    outline: 2px solid #176b9b;
+    outline-offset: 2px;
 }
 
 .mensaje {
