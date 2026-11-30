@@ -53,6 +53,14 @@
     transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
+.userGreeting {
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #f1ead3;
+    color: #3f3f3f;
+    overflow-wrap: anywhere;
+}
+
 .navList .logoutButton {
     display: inline-flex;
     align-items: center;

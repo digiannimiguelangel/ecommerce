@@ -50,7 +50,7 @@ function Header({ image }) {
                                     </li>
                                 </>
                             )}
-                            <span>¡Hola, {user.email}!</span>
+                            <span className={styles.userGreeting}>¡Hola, {user.email}!</span>
                             <button className={styles.logoutButton} onClick={logout}>
                                 Cerrar Sesión
                             </button>
