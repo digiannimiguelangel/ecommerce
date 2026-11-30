@@ -60,8 +60,7 @@ function Cuponera() {
             ) : (
                 <button
                     onClick={() => setMostrarFormulario(true)}
-                    className={styles.submitButton}
-                    style={{ marginBottom: '20px', maxWidth: '250px' }}
+                    className={`${styles.submitButton} ${styles.crearButton}`}
                 >
                     + Crear Nueva Cuponera
                 </button>
