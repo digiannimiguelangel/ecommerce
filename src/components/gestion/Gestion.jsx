@@ -75,10 +75,12 @@ function Gestion() {
                 </button>
             )}
 
-            <GestionList
-                productos={productos}
-                handleDelete={handleDelete}
-                handleEditar={handleEditar} />
+            {!productoEditar && (
+                <GestionList
+                    productos={productos}
+                    handleDelete={handleDelete}
+                    handleEditar={handleEditar} />
+            )}
         </div>
     );
 }
