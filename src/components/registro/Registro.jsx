@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import {
-    getAuth,
-    createUserWithEmailAndPassword
-} from 'firebase/auth';
+import { getAuth, createUserWithEmailAndPassword } from 'firebase/auth';
 import styles from './Registro.module.css';
 
 const Registro = () => {
@@ -13,6 +10,7 @@ const Registro = () => {
     const [error, setError] = useState(null);
 
     const navigate = useNavigate();
+
     const auth = getAuth();
 
     const handleSubmit = async (e) => {
