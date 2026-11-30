@@ -57,7 +57,7 @@ function Header({ image }) {
                         </>
                     ) : (
                         <li>
-                            <Link to="/login">
+                            <Link to="/login" className={styles.logoutButton}>
                                 Login
                             </Link>
                         </li>
