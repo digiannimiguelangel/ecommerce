@@ -53,8 +53,11 @@
     transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
-.logoutButton {
+.navList .logoutButton {
+    display: inline-flex;
+    align-items: center;
     min-height: 32px;
+    box-sizing: border-box;
     padding: 6px 10px;
     border: 0;
     border-radius: 8px;
