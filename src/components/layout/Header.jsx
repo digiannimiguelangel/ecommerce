@@ -40,12 +40,12 @@ function Header({ image }) {
                                 <>
                                     <li>
                                         <Link to="/gestion-productos" className={styles.navLabel}>
-                                            Gestión
+                                            Gestión de productos
                                         </Link>
                                     </li>
                                     <li>
                                         <Link to="/gestion-cupones" className={styles.navLabel}>
-                                            Cupones
+                                            Gestión de cupones
                                         </Link>
                                     </li>
                                 </>
